@@ -7,6 +7,7 @@
         nixpkgs-fmt
         statix
         deadnix
+        lua_ls
       ];
     };
   };
