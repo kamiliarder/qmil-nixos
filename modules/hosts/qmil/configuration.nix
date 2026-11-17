@@ -47,12 +47,6 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
         supportedFilesystems = ["ntfs"];
       };
 
-      fileSystems."/mnt/windows" = {
-        device = "/dev/disk/by-uuid/AE2435342435013F";
-        fsType = "ntfs3";
-        options = [ "nofail" "uid=1000" "rw" ];
-      };
-
       fileSystems."/mnt/seagate" = {
       device = "/dev/disk/by-uuid/4E21-0000";
       fsType = "exfat";
@@ -138,7 +132,13 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
 
   programs.firefox.enable = true;
 
-  programs.nix-ld.enable = true;
+  programs.nix-ld = {
+        enable = true;
+
+        libraries = with pkgs; [
+          stdenv.cc.cc
+        ];
+      };
 
   nixpkgs.config.allowUnfree = true;
 
