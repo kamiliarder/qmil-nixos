@@ -13,8 +13,9 @@ local function discovered_servers()
     local name = vim.fn.fnamemodify(f, ":t:r")
     local ok, cfg = pcall(function() return vim.lsp.config[name] end)
     local cmd = ok and cfg and cfg.cmd or nil
-    -- cmd can be a function (custom/RPC servers): can't inspect it, so keep it.
-    if type(cmd) == "function" or (type(cmd) == "table" and vim.fn.executable(cmd[1]) == 1) then
+    if type(cmd) == "function"
+      or (type(cmd) == "table" and type(cmd[1]) == "string" and vim.fn.executable(cmd[1]) == 1)
+    then
       table.insert(names, name)
     end
   end
