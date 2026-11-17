@@ -22,6 +22,8 @@
           pkgs.nautilus
           pkgs.obs-studio
           pkgs.vesktop
+          pkgs.nodejs
+          pkgs.opencode
         ];
 
         home.pointerCursor = {
