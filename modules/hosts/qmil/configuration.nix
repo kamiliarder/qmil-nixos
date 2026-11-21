@@ -9,6 +9,7 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
     self.nixosModules.noctalia
     self.nixosModules.qmilHome
     inputs.home-manager.nixosModules.home-manager
+    inputs.agenix.nixosModules.default
   ];
 
   # Bootloader
@@ -118,6 +119,10 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
     shell = pkgs.fish;
   };
 
+  age.secrets."ordis-api-key" = {
+    file = "/run/keys/ordis-api-key.age";
+  };
+
   programs.neovim = {
     enable = true;
     defaultEditor = true;
@@ -172,6 +177,8 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
     nwg-displays
     obsidian
     mpv
+    nwg-look
+    adw-gtk3
     ];
 
   system.stateVersion = "26.05";
