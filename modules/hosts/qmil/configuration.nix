@@ -8,6 +8,7 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
     self.nixosModules.niri
     self.nixosModules.noctalia
     self.nixosModules.qmilHome
+    self.nixosModules.ordis
     inputs.home-manager.nixosModules.home-manager
     inputs.agenix.nixosModules.default
   ];
@@ -105,6 +106,12 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
 
   services.openssh.enable = true;
 
+  age.identityPaths = [ "/home/qmil/.ssh/id_ed25519" ];
+
+  age.secrets."ordis-api-key" = {
+    file = ./secrets/ordis-api-key.age;
+  };
+
   services.mysql = {
     enable = true;
     package = pkgs.mysql84;
@@ -119,10 +126,6 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
     description = "qmil";
     extraGroups = [ "networkmanager" "wheel" ];
     shell = pkgs.fish;
-  };
-
-  age.secrets."ordis-api-key" = {
-    file = "/run/keys/ordis-api-key.age";
   };
 
   programs.neovim = {

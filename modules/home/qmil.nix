@@ -24,6 +24,7 @@
           pkgs.vesktop
           pkgs.nodejs
           pkgs.opencode
+          inputs.ordis.packages.${pkgs.system}.ordis
         ];
 
         home.pointerCursor = {
