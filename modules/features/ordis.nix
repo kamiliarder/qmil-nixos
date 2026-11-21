@@ -28,7 +28,7 @@
           description = ''
             Path to user GTK CSS file (e.g. ~/.config/gtk-4.0/noctalia.css).
           '';
-          default = "/home/qmil/.config/gtk-4.0/noctalia.css";
+          default = "${config.home.homeDirectory}/.config/gtk-4.0/noctalia.css";
         };
 
         socketPath = lib.mkOption {
@@ -37,7 +37,7 @@
             Unix socket path for ordis-core to listen on.
             The GUI client connects here via the socket API.
           '';
-          default = "/home/qmil/.config/ordis/control.sock";
+          default = "${config.home.homeDirectory}/.config/ordis/control.sock";
         };
       };
 
