@@ -103,6 +103,8 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
 
   services.cloudflare-warp.enable = true;
 
+  services.openssh.enable = true;
+
   services.mysql = {
     enable = true;
     package = pkgs.mysql84;
