@@ -18,6 +18,16 @@
 
     evangelion-ui.url = "gitlab:lobstermane/evangelion-ui-plymouth";
     evangelion-ui.inputs.nixpkgs.follows = "nixpkgs";
+
+    agenix = {
+      url = "github:ryantm/agenix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    ordis = {
+      url = "github:kamiliarder/assist";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   nixConfig = {
