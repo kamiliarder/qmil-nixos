@@ -109,7 +109,7 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
   age.identityPaths = [ "/home/qmil/.ssh/id_ed25519" ];
 
   age.secrets."ordis-api-key" = {
-    file = ./secrets/ordis-api-key.age;
+    file = ../../secrets/ordis-api-key.age;
   };
 
   services.mysql = {
