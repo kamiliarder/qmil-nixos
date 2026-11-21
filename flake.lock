@@ -1,5 +1,25 @@
 {
   "nodes": {
+    "agenix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792507013,
+        "narHash": "sha256-8tKjSQajD3mUND1GaAuaWTcuyUpgcGsh5V+l4ibzC7U=",
+        "owner": "ryantm",
+        "repo": "agenix",
+        "rev": "5e5b88a0c8e56f291a108c2fe9934054d9745b2e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ryantm",
+        "repo": "agenix",
+        "type": "github"
+      }
+    },
     "evangelion-ui": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -167,14 +187,36 @@
         "type": "github"
       }
     },
+    "ordis": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795285130,
+        "narHash": "sha256-1EAIjZYKl7IBPWi239qnmIRe+zoC6FYKb0z65+vBbUE=",
+        "owner": "kamiliarder",
+        "repo": "assist",
+        "rev": "636aea014fca0c552b722673aa2db206cf43f186",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kamiliarder",
+        "repo": "assist",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
+        "agenix": "agenix",
         "evangelion-ui": "evangelion-ui",
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",
         "import-tree": "import-tree",
         "nixpkgs": "nixpkgs",
         "noctalia": "noctalia",
+        "ordis": "ordis",
         "spicetify-nix": "spicetify-nix"
       }
     },
