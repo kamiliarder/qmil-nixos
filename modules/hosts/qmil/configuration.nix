@@ -110,6 +110,14 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
 
   age.secrets."ordis-api-key" = {
     file = ../../../secrets/ordis-api-key.age;
+    owner = "qmil";
+    mode = "0400";
+  };
+
+  services.ordis = {
+    enable = true;
+    apiKeyFile = config.age.secrets."ordis-api-key".path;
+    extraPath = [ "/etc/profiles/per-user/qmil" ];
   };
 
   services.mysql = {

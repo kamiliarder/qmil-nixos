@@ -161,6 +161,11 @@ window-rule {
     match app-id="zoom"
     open-floating true
 }
+window-rule {
+    match app-id=r#"^dev\.local\.Ordis$"#
+    open-floating true
+    default-floating-position x=16 y=16 relative-to="bottom-right"
+}
 
 debug {
     honor-xdg-activation-with-invalid-serial
@@ -340,6 +345,7 @@ XF86MonBrightnessDown allow-when-locked=true {
     Mod+T hotkey-overlay-title="Open Terminal" { spawn "foot"; }
     Mod+W repeat=false hotkey-overlay-title="Browser" { spawn "firefox"; }
     Mod+Shift+M hotkey-overlay-title="Manage Monitors" { spawn "nwg-displays"; }
+    Mod+A hotkey-overlay-title="Ordis" { spawn "ordis"; }
 }
 
 include "/home/qmil/.config/niri/noctalia.kdl"
