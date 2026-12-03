@@ -194,11 +194,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795361066,
-        "narHash": "sha256-KhtNpUTWjOYIybkKN5Hx4PtqHpf23xCsEfXi25B8IFY=",
+        "lastModified": 1795416835,
+        "narHash": "sha256-m9BS7TK47KDEIUAnihNlPesdApQXCtCPzyqJvGJNRDM=",
         "owner": "kamiliarder",
         "repo": "assist",
-        "rev": "1b4a35ef984fb407573b6834bd2b7cfefed37d9b",
+        "rev": "e3d756ebc04ca3741ad575a860ba5c8783fb7abd",
         "type": "github"
       },
       "original": {
