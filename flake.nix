@@ -27,7 +27,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    nixcord.url = "github:4evy/nixcord";
+    inputs.nixcord.url = "github:4evy/nixcord";
 
     driftwm = {
       url = "github:malbiruk/driftwm";
