@@ -32,6 +32,7 @@
 "mod+h"       = "center-nearest left"
 "mod+j"       = "center-nearest down"
 "mod+k"       = "center-nearest up"
+"mod+l"       = "center-nearest right"
 "mod+shift+h" = "nudge-window left"
 "mod+shift+j" = "nudge-window down"
 "mod+shift+k" = "nudge-window up"
