@@ -7,7 +7,13 @@
     xdg.portal = {
       enable = true;
       extraPortals = [ pkgs.xdg-desktop-portal-wlr ];
-      config.common.default = [ "wlr" "gtk" ];
+      config.driftwm = {
+        default = [ "gtk" ];
+            "org.freedesktop.impl.portal.ScreenCast" = [ "wlr" ];
+            "org.freedesktop.impl.portal.Screenshot" = [ "wlr" ];
+      };
     };
+
+    environment.systemPackages = [ pkgs.fuzzel ];
   };
 }

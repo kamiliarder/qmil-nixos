@@ -60,6 +60,11 @@
 
         wayland.windowManager.driftwm.enable = true;
         xdg.configFile."driftwm/config.toml".source = ./driftwm-config.toml;
+        xdg.configFile."xdg-desktop-portal-wlr/config".text = ''
+          [screencast]
+          chooser_type=dmenu
+          chooser_cmd=fuzzel --dmenu
+        '';
 
         programs.spicetify =
           let
