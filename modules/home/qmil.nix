@@ -21,10 +21,11 @@
           pkgs.mpvpaper
           pkgs.nautilus
           pkgs.obs-studio
-          pkgs.vesktop
+          pkgs.legcord
           pkgs.nodejs
           pkgs.opencode
           inputs.ordis.packages.${pkgs.system}.ordis
+          pkgs.nodejs_24
         ];
 
         home.pointerCursor = {
@@ -54,7 +55,10 @@
 
         imports = [
           inputs.spicetify-nix.homeManagerModules.default
+          inputs.driftwm.homeManagerModules.default
         ];
+
+        wayland.windowManager.driftwm.enable = true;
 
         programs.spicetify =
           let

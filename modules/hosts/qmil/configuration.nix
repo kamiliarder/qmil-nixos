@@ -9,6 +9,7 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
     self.nixosModules.noctalia
     self.nixosModules.qmilHome
     self.nixosModules.ordis
+    self.nixosModules.driftwm
     inputs.home-manager.nixosModules.home-manager
     inputs.agenix.nixosModules.default
   ];
