@@ -20,6 +20,26 @@
         "type": "github"
       }
     },
+    "driftwm": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796316174,
+        "narHash": "sha256-T5dSxfgV0gvhSeaG5y67emOgdS4qJYEB/9zQzcMMPXs=",
+        "owner": "malbiruk",
+        "repo": "driftwm",
+        "rev": "194e742949cea2d5573756ef45e9bc29d58c1e11",
+        "type": "github"
+      },
+      "original": {
+        "owner": "malbiruk",
+        "repo": "driftwm",
+        "type": "github"
+      }
+    },
     "evangelion-ui": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -316,6 +336,7 @@
     "root": {
       "inputs": {
         "agenix": "agenix",
+        "driftwm": "driftwm",
         "evangelion-ui": "evangelion-ui",
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",

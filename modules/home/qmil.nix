@@ -59,6 +59,7 @@
         ];
 
         wayland.windowManager.driftwm.enable = true;
+        xdg.configFile."driftwm/config.toml".source = ./driftwm-config.toml;
 
         programs.spicetify =
           let
