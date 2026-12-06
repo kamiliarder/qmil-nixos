@@ -7,21 +7,10 @@ flake.nixosModules.qmilHardware = { config, lib, pkgs, modulesPath, ... }:
     [ (modulesPath + "/installer/scan/not-detected.nix")
     ];
 
-  boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "usbhid" "uas" "sd_mod" "amdgpu" "nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm" ];
-  boot.initrd.kernelModules = [ "amdgpu" "nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm" ];
+  boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "usbhid" "uas" "sd_mod" ];
+  boot.initrd.kernelModules = [ ];
   boot.kernelModules = [ "kvm-amd" ];
   boot.extraModulePackages = [ ];
-
-  hardware.nvidia = {
-    modesetting.enable = true;
-    powerManagement.enable = true;
-    powerManagement.finegrained = true;
-    open = false;
-    nvidiaSettings = true;
-    package = pkgs.nvidiaPackages.stable;
-  };
-
-  hardware.cpu.amd.updateMicrocode = true;
 
   fileSystems."/" =
     { device = "/dev/disk/by-uuid/143e07c1-06b0-4e62-a1bf-a4f93eba6b62";
@@ -53,5 +42,6 @@ flake.nixosModules.qmilHardware = { config, lib, pkgs, modulesPath, ... }:
   ];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
+  hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
 };
 }

@@ -64,7 +64,3 @@
 # ===== Screenshots =====
 "mod+shift+s" = "spawn grim -g \"$(slurp -d)\" - | wl-copy"
 "alt+Print"   = "spawn driftwm msg screenshot window -o - | wl-copy"
-
-[background]
-type = "wallpaper"
-path = "/home/qmil/Downloads/piqsels.com-id-ftzmz.jpg"
