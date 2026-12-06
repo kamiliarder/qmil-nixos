@@ -29,14 +29,7 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
           theme = "evangelion-ui";
         };
 
-        initrd = {
-          systemd.enable = true;
-          # kernelModules = [ "amdgpu" "nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm" ];
-        };
-
         consoleLogLevel = 3;
-
-        initrd.verbose = false;
 
         kernelParams = [
           "quiet"
@@ -183,7 +176,6 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
     btop
     foot
     fastfetch
-    spotify
     lazygit
     cava
     cloudflare-warp

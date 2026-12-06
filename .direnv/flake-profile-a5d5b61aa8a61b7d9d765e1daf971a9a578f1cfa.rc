@@ -7,15 +7,15 @@ AR='ar'
 export AR
 AS='as'
 export AS
-BASH='/nix/store/svx59425zxp552p2b8gm11qj5r09b56i-bash-5.3p15/bin/bash'
+BASH='/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin/bash'
 CC='gcc'
 export CC
-CONFIG_SHELL='/nix/store/svx59425zxp552p2b8gm11qj5r09b56i-bash-5.3p15/bin/bash'
+CONFIG_SHELL='/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin/bash'
 export CONFIG_SHELL
 CXX='g++'
 export CXX
 HOSTTYPE='x86_64'
-HOST_PATH='/nix/store/xjl7p8dvyk2j53kqf7f43kdj4ypbxz7g-coreutils-9.11/bin:/nix/store/i9wgqa0l88aprvpwfaq5hkfa6pklhlv0-findutils-4.11.0/bin:/nix/store/b8xvzgd52jby5dfpi0pf46nisy6wma5d-diffutils-3.12/bin:/nix/store/qf2wzyq4irhgyhnq3s2hz0ldjq3w8a3x-gnused-4.10/bin:/nix/store/xmvbzzxm5snla5a2cyfhm7hjy9bifx7n-gnugrep-3.12/bin:/nix/store/9zib1q94gka8i5q530364cvy25504qz5-gawk-5.4.1/bin:/nix/store/41l3h8s1lr518n03bsrzv5vsf37bhnb9-gnutar-1.35/bin:/nix/store/l5sll8nxk70p73l5yqbsjy4mh0c3g0v5-gzip-1.14/bin:/nix/store/j3yz0ag9j442229n8harpmp9aa5qyvhn-bzip2-1.0.8-bin/bin:/nix/store/c011mk580m964s1zxjccvdax3fcmppnl-gnumake-4.4.1/bin:/nix/store/svx59425zxp552p2b8gm11qj5r09b56i-bash-5.3p15/bin:/nix/store/81zqbas7qc02yfdj7142fdcqhxgd3cgz-patch-2.8/bin:/nix/store/518dig8gpvqyac6pkksyjjfzvi9zn8vq-xz-5.8.3-bin/bin:/nix/store/fv9yl55hkskpc2cj9c0sdyq91car9kgl-file-5.48/bin'
+HOST_PATH='/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12/bin:/nix/store/5mfxpbn04hqh7prby4qlrkqz6xg2rs85-findutils-4.11.0/bin:/nix/store/ym81ma4pixl0kjn4msp9691djr7x63py-diffutils-3.12/bin:/nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10/bin:/nix/store/3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12/bin:/nix/store/f0jgqrblv8pzpqgi4ixr4wjm4dz2k9kc-gawk-5.4.1/bin:/nix/store/6xafji89ryqvxiv7p1ld5a5c0hqyyhcn-gnutar-1.35/bin:/nix/store/y9qqhn4h4nbma6dysa0bfg0lqzqa7ap0-gzip-1.15/bin:/nix/store/1kjh8cpqb5kq3mp9pivbwvylkz5rx7h2-bzip2-1.0.8-bin/bin:/nix/store/mplc4ilvbcpfcmg8z01v4jxbcyri7ipv-gnumake-4.4.1/bin:/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin:/nix/store/9y0m2c47p9csgb40m7r4jvlykgkm8psi-patch-2.8.1/bin:/nix/store/i9s93672l2rbsbrwv4qn8dxb29vakc0m-xz-5.8.4-bin/bin:/nix/store/y10gkgd3bbwd94891v3786zl476jw466-file-5.48/bin'
 export HOST_PATH
 IFS=' 	
 '
@@ -25,17 +25,17 @@ LD='ld'
 export LD
 LINENO='79'
 MACHTYPE='x86_64-pc-linux-gnu'
-NIX_BINTOOLS='/nix/store/0fdc105g1896ganr8916rsjxhvr9qv5b-binutils-wrapper-2.46'
+NIX_BINTOOLS='/nix/store/xp6bgs9fzbdy5xxqp6dfxnpv89rgald7-binutils-wrapper-2.46'
 export NIX_BINTOOLS
 NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
 export NIX_BINTOOLS_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
 NIX_BUILD_CORES='12'
 export NIX_BUILD_CORES
-NIX_CC='/nix/store/z4c6k0mrlkwl3s4w9ysxc8vq1wylm3ms-gcc-wrapper-15.3.0'
+NIX_CC='/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0'
 export NIX_CC
 NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu='1'
 export NIX_CC_WRAPPER_TARGET_HOST_x86_64_unknown_linux_gnu
-NIX_CFLAGS_COMPILE=' -frandom-seed=9z9rx1l5c7'
+NIX_CFLAGS_COMPILE=' -frandom-seed=b5b4fasfqd'
 export NIX_CFLAGS_COMPILE
 NIX_ENFORCE_NO_NATIVE='1'
 export NIX_ENFORCE_NO_NATIVE
@@ -56,14 +56,14 @@ OLDPWD=''
 export OLDPWD
 OPTERR='1'
 OSTYPE='linux-gnu'
-PATH='/nix/store/50kzcpf2r3xcbpyawllwhqcyp6cc8c1m-nil-2026-07-23/bin:/nix/store/3ncxp29pkym7n38rldcjq9nyz1ankf2w-nixpkgs-fmt-1.3.0/bin:/nix/store/sq9vqxkxxspml01mihchj1h2v7j30rwk-statix-0.5.8-unstable-2026-07-17/bin:/nix/store/3jwyxlfn9mb5ykgqlsr0r7djxa1vf9lv-deadnix-1.3.2/bin:/nix/store/kbjv3z2gr02irysfr3zyv34ldx0nv2yw-lua-language-server-3.19.1/bin:/nix/store/h9wq5kdv1jc9hxmwgn9vh9bwsigmnsj6-patchelf-0.15.2/bin:/nix/store/z4c6k0mrlkwl3s4w9ysxc8vq1wylm3ms-gcc-wrapper-15.3.0/bin:/nix/store/8sjgd7q3mdks1rb7rbcv0sallhvrhai5-gcc-15.3.0/bin:/nix/store/fdpy1l72q9gvq8d9snrdq67gm0j5s1dg-glibc-2.42-84-bin/bin:/nix/store/xjl7p8dvyk2j53kqf7f43kdj4ypbxz7g-coreutils-9.11/bin:/nix/store/0fdc105g1896ganr8916rsjxhvr9qv5b-binutils-wrapper-2.46/bin:/nix/store/31gnwsgag5qa14hfblqi5hyn71pyx7py-binutils-2.46/bin:/nix/store/xjl7p8dvyk2j53kqf7f43kdj4ypbxz7g-coreutils-9.11/bin:/nix/store/i9wgqa0l88aprvpwfaq5hkfa6pklhlv0-findutils-4.11.0/bin:/nix/store/b8xvzgd52jby5dfpi0pf46nisy6wma5d-diffutils-3.12/bin:/nix/store/qf2wzyq4irhgyhnq3s2hz0ldjq3w8a3x-gnused-4.10/bin:/nix/store/xmvbzzxm5snla5a2cyfhm7hjy9bifx7n-gnugrep-3.12/bin:/nix/store/9zib1q94gka8i5q530364cvy25504qz5-gawk-5.4.1/bin:/nix/store/41l3h8s1lr518n03bsrzv5vsf37bhnb9-gnutar-1.35/bin:/nix/store/l5sll8nxk70p73l5yqbsjy4mh0c3g0v5-gzip-1.14/bin:/nix/store/j3yz0ag9j442229n8harpmp9aa5qyvhn-bzip2-1.0.8-bin/bin:/nix/store/c011mk580m964s1zxjccvdax3fcmppnl-gnumake-4.4.1/bin:/nix/store/svx59425zxp552p2b8gm11qj5r09b56i-bash-5.3p15/bin:/nix/store/81zqbas7qc02yfdj7142fdcqhxgd3cgz-patch-2.8/bin:/nix/store/518dig8gpvqyac6pkksyjjfzvi9zn8vq-xz-5.8.3-bin/bin:/nix/store/fv9yl55hkskpc2cj9c0sdyq91car9kgl-file-5.48/bin'
+PATH='/nix/store/ipp1sfsnxd8k9kdqg8myn5zla6yvmxw8-nil-2026-07-23/bin:/nix/store/2fafc306ygzwys8gmpd3bsfi7sxyh23z-nixpkgs-fmt-1.3.0/bin:/nix/store/djsgva9pg9gdfnsbwz0q1r5jr3ma8kdg-statix-0.6.0-unstable-2026-11-20/bin:/nix/store/l0f5yihs07zcv3lc6msq67aky119c5gs-deadnix-1.3.2/bin:/nix/store/44pq2kd3v4a5y05a2iq0m1qirzjgv92r-lua-language-server-3.19.2/bin:/nix/store/v8rvs8a53pimhkhr4x6k8mqdnr2l171r-patchelf-0.15.2/bin:/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0/bin:/nix/store/rad3vm43l3zqnyzz9szga2gf0i09f2px-gcc-16.2.0/bin:/nix/store/ddldjyi99ad1ya9c5vjwhahaxpqjdblp-glibc-2.44-57-bin/bin:/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12/bin:/nix/store/xp6bgs9fzbdy5xxqp6dfxnpv89rgald7-binutils-wrapper-2.46/bin:/nix/store/1r4l0ml67smnxb4abbym0mhl3m8bfzg6-binutils-2.46/bin:/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12/bin:/nix/store/5mfxpbn04hqh7prby4qlrkqz6xg2rs85-findutils-4.11.0/bin:/nix/store/ym81ma4pixl0kjn4msp9691djr7x63py-diffutils-3.12/bin:/nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10/bin:/nix/store/3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12/bin:/nix/store/f0jgqrblv8pzpqgi4ixr4wjm4dz2k9kc-gawk-5.4.1/bin:/nix/store/6xafji89ryqvxiv7p1ld5a5c0hqyyhcn-gnutar-1.35/bin:/nix/store/y9qqhn4h4nbma6dysa0bfg0lqzqa7ap0-gzip-1.15/bin:/nix/store/1kjh8cpqb5kq3mp9pivbwvylkz5rx7h2-bzip2-1.0.8-bin/bin:/nix/store/mplc4ilvbcpfcmg8z01v4jxbcyri7ipv-gnumake-4.4.1/bin:/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin:/nix/store/9y0m2c47p9csgb40m7r4jvlykgkm8psi-patch-2.8.1/bin:/nix/store/i9s93672l2rbsbrwv4qn8dxb29vakc0m-xz-5.8.4-bin/bin:/nix/store/y10gkgd3bbwd94891v3786zl476jw466-file-5.48/bin'
 export PATH
 PS4='+ '
 RANLIB='ranlib'
 export RANLIB
 READELF='readelf'
 export READELF
-SHELL='/nix/store/svx59425zxp552p2b8gm11qj5r09b56i-bash-5.3p15/bin/bash'
+SHELL='/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin/bash'
 export SHELL
 SIZE='size'
 export SIZE
@@ -73,7 +73,7 @@ STRINGS='strings'
 export STRINGS
 STRIP='strip'
 export STRIP
-XDG_DATA_DIRS='/nix/store/kbjv3z2gr02irysfr3zyv34ldx0nv2yw-lua-language-server-3.19.1/share:/nix/store/h9wq5kdv1jc9hxmwgn9vh9bwsigmnsj6-patchelf-0.15.2/share'
+XDG_DATA_DIRS='/nix/store/44pq2kd3v4a5y05a2iq0m1qirzjgv92r-lua-language-server-3.19.2/share:/nix/store/v8rvs8a53pimhkhr4x6k8mqdnr2l171r-patchelf-0.15.2/share'
 export XDG_DATA_DIRS
 __structuredAttrs=''
 export __structuredAttrs
@@ -92,14 +92,14 @@ buildPhase='{ echo "------------------------------------------------------------
 } >> "$out"
 '
 export buildPhase
-builder='/nix/store/svx59425zxp552p2b8gm11qj5r09b56i-bash-5.3p15/bin/bash'
+builder='/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin/bash'
 export builder
 cmakeFlags=''
 export cmakeFlags
 configureFlags=''
 export configureFlags
 defaultBuildInputs=''
-defaultNativeBuildInputs='/nix/store/h9wq5kdv1jc9hxmwgn9vh9bwsigmnsj6-patchelf-0.15.2 /nix/store/rjri54xd29c5qfwj124j62ffzjjigjmh-update-autotools-gnu-config-scripts-hook /nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh /nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh /nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh /nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh /nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh /nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh /nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh /nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh /nix/store/cmzya9irvxzlkh7lfy6i82gbp0saxqj3-multiple-outputs.sh /nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh /nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh /nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh /nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh /nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh /nix/store/z4c6k0mrlkwl3s4w9ysxc8vq1wylm3ms-gcc-wrapper-15.3.0'
+defaultNativeBuildInputs='/nix/store/v8rvs8a53pimhkhr4x6k8mqdnr2l171r-patchelf-0.15.2 /nix/store/kkzsczf0024wkqp1xvn0ma4bcqqacvsg-update-autotools-gnu-config-scripts-hook /nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh /nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh /nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh /nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh /nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh /nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh /nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh /nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh /nix/store/yzh0fbrlmkv6m2y6km6zn6mwnwdv51xf-multiple-outputs.sh /nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh /nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh /nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh /nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh /nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh /nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0'
 depsBuildBuild=''
 export depsBuildBuild
 depsBuildBuildPropagated=''
@@ -129,12 +129,12 @@ declare -a envHostHostHooks=('ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
 declare -a envHostTargetHooks=('ccWrapper_addCVars' 'bintoolsWrapper_addLDVars' )
 declare -a envTargetTargetHooks=()
 declare -a fixupOutputHooks=('if [ -z "${dontPatchELF-}" ]; then patchELF "$prefix"; fi' 'if [[ -z "${noAuditTmpdir-}" && -e "$prefix" ]]; then auditTmpdir "$prefix"; fi' 'if [ -z "${dontGzipMan-}" ]; then compressManPages "$prefix"; fi' '_moveLib64' '_moveSbin' '_moveSystemdUserUnits' 'patchShebangsAuto' '_pruneLibtoolFiles' '_doStrip' )
-initialPath='/nix/store/xjl7p8dvyk2j53kqf7f43kdj4ypbxz7g-coreutils-9.11 /nix/store/i9wgqa0l88aprvpwfaq5hkfa6pklhlv0-findutils-4.11.0 /nix/store/b8xvzgd52jby5dfpi0pf46nisy6wma5d-diffutils-3.12 /nix/store/qf2wzyq4irhgyhnq3s2hz0ldjq3w8a3x-gnused-4.10 /nix/store/xmvbzzxm5snla5a2cyfhm7hjy9bifx7n-gnugrep-3.12 /nix/store/9zib1q94gka8i5q530364cvy25504qz5-gawk-5.4.1 /nix/store/41l3h8s1lr518n03bsrzv5vsf37bhnb9-gnutar-1.35 /nix/store/l5sll8nxk70p73l5yqbsjy4mh0c3g0v5-gzip-1.14 /nix/store/j3yz0ag9j442229n8harpmp9aa5qyvhn-bzip2-1.0.8-bin /nix/store/c011mk580m964s1zxjccvdax3fcmppnl-gnumake-4.4.1 /nix/store/svx59425zxp552p2b8gm11qj5r09b56i-bash-5.3p15 /nix/store/81zqbas7qc02yfdj7142fdcqhxgd3cgz-patch-2.8 /nix/store/518dig8gpvqyac6pkksyjjfzvi9zn8vq-xz-5.8.3-bin /nix/store/fv9yl55hkskpc2cj9c0sdyq91car9kgl-file-5.48'
+initialPath='/nix/store/g57zg1bh6jvpzvzdpn0x6dlkcdfh55wm-coreutils-9.12 /nix/store/5mfxpbn04hqh7prby4qlrkqz6xg2rs85-findutils-4.11.0 /nix/store/ym81ma4pixl0kjn4msp9691djr7x63py-diffutils-3.12 /nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10 /nix/store/3fpypqjc14mk3ijpibayff6kcyw4vaqn-gnugrep-3.12 /nix/store/f0jgqrblv8pzpqgi4ixr4wjm4dz2k9kc-gawk-5.4.1 /nix/store/6xafji89ryqvxiv7p1ld5a5c0hqyyhcn-gnutar-1.35 /nix/store/y9qqhn4h4nbma6dysa0bfg0lqzqa7ap0-gzip-1.15 /nix/store/1kjh8cpqb5kq3mp9pivbwvylkz5rx7h2-bzip2-1.0.8-bin /nix/store/mplc4ilvbcpfcmg8z01v4jxbcyri7ipv-gnumake-4.4.1 /nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20 /nix/store/9y0m2c47p9csgb40m7r4jvlykgkm8psi-patch-2.8.1 /nix/store/i9s93672l2rbsbrwv4qn8dxb29vakc0m-xz-5.8.4-bin /nix/store/y10gkgd3bbwd94891v3786zl476jw466-file-5.48'
 mesonFlags=''
 export mesonFlags
 name='nix-shell-env'
 export name
-nativeBuildInputs='/nix/store/50kzcpf2r3xcbpyawllwhqcyp6cc8c1m-nil-2026-07-23 /nix/store/3ncxp29pkym7n38rldcjq9nyz1ankf2w-nixpkgs-fmt-1.3.0 /nix/store/sq9vqxkxxspml01mihchj1h2v7j30rwk-statix-0.5.8-unstable-2026-07-17 /nix/store/3jwyxlfn9mb5ykgqlsr0r7djxa1vf9lv-deadnix-1.3.2 /nix/store/kbjv3z2gr02irysfr3zyv34ldx0nv2yw-lua-language-server-3.19.1'
+nativeBuildInputs='/nix/store/ipp1sfsnxd8k9kdqg8myn5zla6yvmxw8-nil-2026-07-23 /nix/store/2fafc306ygzwys8gmpd3bsfi7sxyh23z-nixpkgs-fmt-1.3.0 /nix/store/djsgva9pg9gdfnsbwz0q1r5jr3ma8kdg-statix-0.6.0-unstable-2026-11-20 /nix/store/l0f5yihs07zcv3lc6msq67aky119c5gs-deadnix-1.3.2 /nix/store/44pq2kd3v4a5y05a2iq0m1qirzjgv92r-lua-language-server-3.19.2'
 export nativeBuildInputs
 out='/home/qmil/nixos/outputs/out'
 export out
@@ -153,9 +153,9 @@ patches=''
 export patches
 phases='buildPhase'
 export phases
-pkg='/nix/store/z4c6k0mrlkwl3s4w9ysxc8vq1wylm3ms-gcc-wrapper-15.3.0'
+pkg='/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0'
 declare -a pkgsBuildBuild=()
-declare -a pkgsBuildHost=('/nix/store/50kzcpf2r3xcbpyawllwhqcyp6cc8c1m-nil-2026-07-23' '/nix/store/3ncxp29pkym7n38rldcjq9nyz1ankf2w-nixpkgs-fmt-1.3.0' '/nix/store/sq9vqxkxxspml01mihchj1h2v7j30rwk-statix-0.5.8-unstable-2026-07-17' '/nix/store/3jwyxlfn9mb5ykgqlsr0r7djxa1vf9lv-deadnix-1.3.2' '/nix/store/kbjv3z2gr02irysfr3zyv34ldx0nv2yw-lua-language-server-3.19.1' '/nix/store/h9wq5kdv1jc9hxmwgn9vh9bwsigmnsj6-patchelf-0.15.2' '/nix/store/rjri54xd29c5qfwj124j62ffzjjigjmh-update-autotools-gnu-config-scripts-hook' '/nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh' '/nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh' '/nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh' '/nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh' '/nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh' '/nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh' '/nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh' '/nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh' '/nix/store/cmzya9irvxzlkh7lfy6i82gbp0saxqj3-multiple-outputs.sh' '/nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh' '/nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh' '/nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh' '/nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh' '/nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh' '/nix/store/z4c6k0mrlkwl3s4w9ysxc8vq1wylm3ms-gcc-wrapper-15.3.0' '/nix/store/0fdc105g1896ganr8916rsjxhvr9qv5b-binutils-wrapper-2.46' )
+declare -a pkgsBuildHost=('/nix/store/ipp1sfsnxd8k9kdqg8myn5zla6yvmxw8-nil-2026-07-23' '/nix/store/2fafc306ygzwys8gmpd3bsfi7sxyh23z-nixpkgs-fmt-1.3.0' '/nix/store/djsgva9pg9gdfnsbwz0q1r5jr3ma8kdg-statix-0.6.0-unstable-2026-11-20' '/nix/store/l0f5yihs07zcv3lc6msq67aky119c5gs-deadnix-1.3.2' '/nix/store/44pq2kd3v4a5y05a2iq0m1qirzjgv92r-lua-language-server-3.19.2' '/nix/store/v8rvs8a53pimhkhr4x6k8mqdnr2l171r-patchelf-0.15.2' '/nix/store/kkzsczf0024wkqp1xvn0ma4bcqqacvsg-update-autotools-gnu-config-scripts-hook' '/nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh' '/nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh' '/nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh' '/nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh' '/nix/store/5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh' '/nix/store/fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh' '/nix/store/kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh' '/nix/store/pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh' '/nix/store/yzh0fbrlmkv6m2y6km6zn6mwnwdv51xf-multiple-outputs.sh' '/nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh' '/nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh' '/nix/store/xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh' '/nix/store/z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh' '/nix/store/89igyzp72y4ky0qyj4x5r52z84w203ki-strip.sh' '/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0' '/nix/store/xp6bgs9fzbdy5xxqp6dfxnpv89rgald7-binutils-wrapper-2.46' )
 declare -a pkgsBuildTarget=()
 declare -a pkgsHostHost=()
 declare -a pkgsHostTarget=()
@@ -175,11 +175,11 @@ declare -a propagatedHostDepFiles=('propagated-host-host-deps' 'propagated-build
 propagatedNativeBuildInputs=''
 export propagatedNativeBuildInputs
 declare -a propagatedTargetDepFiles=('propagated-target-target-deps' )
-shell='/nix/store/svx59425zxp552p2b8gm11qj5r09b56i-bash-5.3p15/bin/bash'
+shell='/nix/store/1cyiaq51190ixf0i9zs3rk4wqrfcxsvl-bash-5.3p20/bin/bash'
 export shell
 shellHook=''
 export shellHook
-stdenv='/nix/store/dp0zdsysxsli2xncj4prvhsik08qn697-stdenv-linux'
+stdenv='/nix/store/b3yx80389pp7i2f7qpl0yiqgxhj8saj3-stdenv-linux'
 export stdenv
 strictDeps=''
 export strictDeps
@@ -582,17 +582,20 @@ _multioutPropagateDev ()
     if [ -z "$propagaterOutput" ]; then
         propagaterOutput="$outputFirst";
     fi;
-    if [ -z "${propagatedBuildOutputs+1}" ]; then
+    local outputsToPropagate=();
+    if declare -p propagatedBuildOutputs &> /dev/null; then
+        concatTo outputsToPropagate propagatedBuildOutputs;
+    else
         local po_dirty="$outputBin $outputInclude $outputLib";
         set +o pipefail;
-        propagatedBuildOutputs=`echo "$po_dirty"             | tr -s ' ' '\n' | grep -v -F "$propagaterOutput"             | sort -u | tr '\n' ' ' `;
+        readarray -t outputsToPropagate < <(echo "$po_dirty" | tr -s ' ' '\n' | grep -v -F "$propagaterOutput" | sort -u);
         set -o pipefail;
     fi;
-    if [ -z "$propagatedBuildOutputs" ]; then
+    if [[ "${#outputsToPropagate[@]}" -eq 0 ]]; then
         return;
     fi;
     mkdir -p "${!propagaterOutput}"/nix-support;
-    for output in $propagatedBuildOutputs;
+    for output in "${outputsToPropagate[@]}";
     do
         echo -n " ${!output}" >> "${!propagaterOutput}"/nix-support/propagated-build-inputs;
     done
@@ -2059,11 +2062,12 @@ unpackPhase ()
     fi;
     local -a srcsArray;
     concatTo srcsArray srcs;
-    local dirsBefore="";
+    local -a dirsBefore=();
+    local dirBefore;
     for i in *;
     do
         if [ -d "$i" ]; then
-            dirsBefore="$dirsBefore $i ";
+            dirsBefore+=("$i");
         fi;
     done;
     for i in "${srcsArray[@]}";
@@ -2078,18 +2082,17 @@ unpackPhase ()
             for i in *;
             do
                 if [ -d "$i" ]; then
-                    case $dirsBefore in 
-                        *\ $i\ *)
-
-                        ;;
-                        *)
-                            if [ -n "$sourceRoot" ]; then
-                                echo "unpacker produced multiple directories";
-                                exit 1;
-                            fi;
-                            sourceRoot="$i"
-                        ;;
-                    esac;
+                    for dirBefore in "${dirsBefore[@]}";
+                    do
+                        if [ "$i" = "$dirBefore" ]; then
+                            continue 2;
+                        fi;
+                    done;
+                    if [ -n "$sourceRoot" ]; then
+                        echo "unpacker produced multiple directories";
+                        exit 1;
+                    fi;
+                    sourceRoot="$i";
                 fi;
             done;
         fi;
@@ -2115,7 +2118,7 @@ updateAutotoolsGnuConfigScriptsPhase ()
         for f in $(find . -type f -name "$script");
         do
             echo "Updating Autotools / GNU config script to a newer upstream version: $f";
-            cp -f "/nix/store/n8k0wza75nmrx08civlj29h26scx2fjh-gnu-config-2024-01-01/$script" "$f";
+            cp -f "/nix/store/0q1sb7djn1ch3npi5lqihi0y512q47vq-gnu-config-2024-01-01/$script" "$f";
         done;
     done
 }
