@@ -1,6 +1,12 @@
-[keybindings]
+# autostart
+autostart = [
+  "noctalia",
+  "wl-paste --type text --watch cliphist store",
+  "wl-paste --type image --watch cliphist store",
+]
 
-# ===== Noctalia =====
+[keybindings]
+# noctalia
 "mod+space"            = "spawn noctalia msg panel-toggle launcher"
 "mod+comma"            = "spawn noctalia msg settings-toggle"
 "mod+v"                = "spawn noctalia msg panel-toggle clipboard"
@@ -13,14 +19,13 @@
 "XF86MonBrightnessUp"  = "spawn noctalia msg brightness-up"
 "XF86MonBrightnessDown" = "spawn noctalia msg brightness-down"
 
-# ===== Apps (niri bindings) =====
+# apps
 "mod+e"       = "spawn nautilus"
 "mod+t"       = "spawn foot"
 "mod+w"       = "spawn firefox"
 "mod+a"       = "spawn ordis"
 "mod+shift+m" = "spawn nwg-displays"
 
-# ===== Defaults moved out of the way =====
 "mod+ctrl+e"     = "toggle-cursor-pan"
 "mod+shift+t"    = "toggle-pin-to-screen"
 "mod+ctrl+a"     = "home-toggle"
@@ -28,7 +33,7 @@
 "mod+ctrl+w"     = "zoom-to-fit"
 "mod+ctrl+x"     = "focus-center"
 
-# ===== Focus and move on the canvas (niri hjkl) =====
+# focus and move windows
 "mod+h"       = "center-nearest left"
 "mod+j"       = "center-nearest down"
 "mod+k"       = "center-nearest up"
@@ -38,7 +43,7 @@
 "mod+shift+k" = "nudge-window up"
 "mod+shift+l" = "nudge-window right"
 
-# ===== Monitors (niri Mod+Ctrl / Mod+Shift+Ctrl) =====
+# monitors
 "mod+ctrl+h"       = "send-cursor-to-output left"
 "mod+ctrl+j"       = "send-cursor-to-output down"
 "mod+ctrl+k"       = "send-cursor-to-output up"
@@ -48,7 +53,7 @@
 "mod+shift+ctrl+k" = "send-to-output up"
 "mod+shift+ctrl+l" = "send-to-output right"
 
-# ===== Windows =====
+# windows
 "mod+f"       = "fit-window"
 "mod+shift+f" = "toggle-fullscreen"
 "mod+shift+e" = "quit"
@@ -56,11 +61,15 @@
 "mod+o"       = "zoom-to-fit"
 "mod+ctrl+shift+right" = "grow-window right"
 "mod+ctrl+shift+left"  = "shrink-window right"
-
-# ===== Alt-tab (niri recent-windows) =====
 "alt+grave"       = "cycle-windows forward"
 "alt+shift+grave" = "cycle-windows backward"
 
-# ===== Screenshots =====
+# misc
 "mod+shift+s" = "spawn grim -g \"$(slurp -d)\" - | wl-copy"
 "alt+Print"   = "spawn driftwm msg screenshot window -o - | wl-copy"
+"mod+shift+r" = "reload-config"
+
+# wallpaper
+[background]
+type = "tile"
+path = "/home/qmil/Pictures/Wallpapers/gigapixel/map.tif"
