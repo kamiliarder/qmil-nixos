@@ -83,7 +83,8 @@
               adblock
             ];
 
-            theme = spicePkgs.themes.text;
+            theme = spicePkgs.themes.dreary;
+            colorScheme = "BIB";
             };
       };
     };
