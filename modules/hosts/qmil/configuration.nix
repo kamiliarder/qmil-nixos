@@ -43,6 +43,10 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
           "splash"
           "rd.udev.log_level=3"
           "rd.systemd.show_status=auto"
+          "nvidia.NVreg_PreserveMemory=1"
+          "amdgpu.runpm=1"
+          "amdgpu.aspm=1"
+          "pcie_aspm=force"
         ];
 
         loader.timeout = 5;
