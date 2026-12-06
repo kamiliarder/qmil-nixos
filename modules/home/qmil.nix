@@ -21,7 +21,6 @@
           pkgs.mpvpaper
           pkgs.nautilus
           pkgs.obs-studio
-          pkgs.legcord
           pkgs.nodejs
           pkgs.opencode
           inputs.ordis.packages.${pkgs.system}.ordis
@@ -53,9 +52,16 @@
           '';
         };
 
+        programs.nixcord = {
+          enable = true;
+          discord.vencord.enable = true;
+          config.plugins.hideMedia.enable = true;
+        };
+
         imports = [
           inputs.spicetify-nix.homeManagerModules.default
           inputs.driftwm.homeManagerModules.default
+          inputs.nixcord.homeModules.nixcord
         ];
 
         wayland.windowManager.driftwm.enable = true;
