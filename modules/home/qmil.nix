@@ -20,7 +20,12 @@
           pkgs.playerctl
           pkgs.mpvpaper
           pkgs.nautilus
-          pkgs.obs-studio
+
+          (pkgs.writeShellScriptBin "obs" ''
+            export LD_LIBRARY_PATH=/run/opengl-driver/lib''${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
+            exec ${pkgs.obs-studio}/bin/obs "$@"
+          '')
+
           pkgs.nodejs
           pkgs.opencode
           inputs.ordis.packages.${pkgs.system}.ordis
@@ -69,7 +74,7 @@
         xdg.configFile."xdg-desktop-portal-wlr/config".text = ''
           [screencast]
           chooser_type=dmenu
-          chooser_cmd=fuzzel --dmenu
+          chooser_cmd=mew -l 4 -p "which screen"
         '';
 
         programs.spicetify =
