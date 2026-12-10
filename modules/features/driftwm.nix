@@ -14,6 +14,6 @@
       };
     };
 
-    environment.systemPackages = [ pkgs.fuzzel ];
+    environment.systemPackages = [ pkgs.mew ];
   };
 }

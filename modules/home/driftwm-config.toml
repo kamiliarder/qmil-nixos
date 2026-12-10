@@ -64,6 +64,9 @@ autostart = [
 "alt+grave"       = "cycle-windows forward"
 "alt+shift+grave" = "cycle-windows backward"
 
+# session
+"mod+ctrl+shift+q" = "quit"
+
 # misc
 "mod+shift+s" = "spawn grim -g \"$(slurp -d)\" - | wl-copy"
 "alt+Print"   = "spawn driftwm msg screenshot window -o - | wl-copy"
@@ -71,5 +74,10 @@ autostart = [
 
 # wallpaper
 [background]
-type = "tile"
-path = "/home/qmil/Pictures/Wallpapers/gigapixel/map.tif"
+type = "none"
+# path = "/home/qmil/Pictures/Wallpapers/gigapixel/"
+
+
+# general settings
+focus_follows_mouse = true
+restore_windows = "relaunch"
