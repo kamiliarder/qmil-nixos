@@ -185,6 +185,8 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
     mpv
     nwg-look
     adw-gtk3
+    grim
+    slurp
     ];
 
   system.stateVersion = "26.05";
