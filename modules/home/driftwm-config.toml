@@ -1,14 +1,12 @@
+# general settings
+focus_follows_mouse = true
+
 # autostart
 autostart = [
   "noctalia",
   "wl-paste --type text --watch cliphist store",
   "wl-paste --type image --watch cliphist store",
 ]
-
-# general settings
-restore_windows = "relaunch"
-focus_follows_mouse = true
-
 
 [keybindings]
 # noctalia
@@ -61,7 +59,6 @@ focus_follows_mouse = true
 # windows
 "mod+f"       = "fit-window"
 "mod+shift+f" = "toggle-fullscreen"
-"mod+shift+e" = "quit"
 "mod+tab"     = "zoom-to-fit"
 "mod+o"       = "zoom-to-fit"
 "mod+ctrl+shift+right" = "grow-window right"
@@ -69,7 +66,7 @@ focus_follows_mouse = true
 "alt+grave"       = "cycle-windows forward"
 "alt+shift+grave" = "cycle-windows backward"
 
-# session
+# quit driftwm
 "mod+ctrl+shift+q" = "quit"
 
 # misc
@@ -82,4 +79,5 @@ focus_follows_mouse = true
 type = "none"
 # path = "/home/qmil/Pictures/Wallpapers/gigapixel/map.tif"
 
-
+[session]
+restore_windows = "relaunch"
