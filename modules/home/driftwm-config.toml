@@ -5,6 +5,11 @@ autostart = [
   "wl-paste --type image --watch cliphist store",
 ]
 
+# general settings
+restore_windows = "relaunch"
+focus_follows_mouse = true
+
+
 [keybindings]
 # noctalia
 "mod+space"            = "spawn noctalia msg panel-toggle launcher"
@@ -75,9 +80,6 @@ autostart = [
 # wallpaper
 [background]
 type = "none"
-# path = "/home/qmil/Pictures/Wallpapers/gigapixel/"
+# path = "/home/qmil/Pictures/Wallpapers/gigapixel/map.tif"
 
 
-# general settings
-focus_follows_mouse = true
-restore_windows = "relaunch"
