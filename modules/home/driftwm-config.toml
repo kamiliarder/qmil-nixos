@@ -65,6 +65,7 @@ autostart = [
 "mod+ctrl+shift+left"  = "shrink-window right"
 "alt+grave"       = "cycle-windows forward"
 "alt+shift+grave" = "cycle-windows backward"
+"alt+tab" = "spawn noctalia msg window-switcher hold"
 
 # quit driftwm
 "mod+ctrl+shift+q" = "quit"
