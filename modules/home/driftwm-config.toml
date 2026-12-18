@@ -26,54 +26,62 @@ autostart = [
 "mod+e"       = "spawn nautilus"
 "mod+t"       = "spawn foot"
 "mod+w"       = "spawn firefox"
-"mod+a"       = "spawn ordis"
-"mod+shift+m" = "spawn nwg-displays"
-
-"mod+ctrl+e"     = "toggle-cursor-pan"
-"mod+shift+t"    = "toggle-pin-to-screen"
-"mod+ctrl+a"     = "home-toggle"
-"mod+ctrl+m"     = "fit-window-snapped"
-"mod+ctrl+w"     = "zoom-to-fit"
-"mod+ctrl+x"     = "focus-center"
-
-# focus and move windows
-"mod+h"       = "center-nearest left"
-"mod+j"       = "center-nearest down"
-"mod+k"       = "center-nearest up"
-"mod+l"       = "center-nearest right"
-"mod+shift+h" = "nudge-window left"
-"mod+shift+j" = "nudge-window down"
-"mod+shift+k" = "nudge-window up"
-"mod+shift+l" = "nudge-window right"
 
 # monitors
-"mod+ctrl+h"       = "send-cursor-to-output left"
-"mod+ctrl+j"       = "send-cursor-to-output down"
-"mod+ctrl+k"       = "send-cursor-to-output up"
-"mod+ctrl+l"       = "send-cursor-to-output right"
+"mod+shift+alt+h"       = "send-cursor-to-output left"
+"mod+shift+alt+j"       = "send-cursor-to-output down"
+"mod+shift+alt+k"       = "send-cursor-to-output up"
+"mod+shift+alt+l"       = "send-cursor-to-output right"
 "mod+shift+ctrl+h" = "send-to-output left"
 "mod+shift+ctrl+j" = "send-to-output down"
 "mod+shift+ctrl+k" = "send-to-output up"
 "mod+shift+ctrl+l" = "send-to-output right"
 
 # windows
-"mod+f"       = "fit-window"
+"mod+f"       = "fit-window-snapped"
 "mod+shift+f" = "toggle-fullscreen"
-"mod+tab"     = "zoom-to-fit"
-"mod+o"       = "zoom-to-fit"
-"mod+ctrl+shift+right" = "grow-window right"
-"mod+ctrl+shift+left"  = "shrink-window right"
-"alt+grave"       = "cycle-windows forward"
-"alt+shift+grave" = "cycle-windows backward"
-"alt+tab" = "spawn noctalia msg window-switcher hold"
+"mod+shift+p"    = "toggle-pin-to-screen"
+# resizing
+"mod+ctrl+right" = "resize-to-snap right"
+"mod+ctrl+left"  = "resize-to-snap right"
+"mod+ctrl+up" = "resize-to-snap up"
+"mod+ctrl+down" = "resize-to-snap down"
+"mod+ctrl+h" = "grow-window left"
+"mod+ctrl+j" = "grow-window down"
+"mod+ctrl+k" = "grow-window up"
+"mod+ctrl+l" = "grow-window right"
+"mod+ctrl+alt+h" = "shrink-window right"
+"mod+ctrl+alt+j" = "shrink-window up"
+"mod+ctrl+alt+k" = "shrink-window down"
+"mod+ctrl+alt+l" = "shrink-window left"
 
-# quit driftwm
-"mod+ctrl+shift+q" = "quit"
+# navigation
+"mod+c"       = "focus-center"
+"mod+h"       = "center-nearest left"
+"mod+j"       = "center-nearest down"
+"mod+k"       = "center-nearest up"
+"mod+l"       = "center-nearest right"
+"alt+tab" = "spawn noctalia msg window-switcher hold"
+"mod+o"       = "zoom-to-fit"
+# moving
+"mod+shift+h" = "move-to-snap left"
+"mod+shift+j" = "move-to-snap down"
+"mod+shift+k" = "move-to-snap up"
+"mod+shift+l" = "move-to-snap right"
+"mod+shift+left" = "nudge-window left"
+"mod+shift+down" = "nudge-window down"
+"mod+shift+up" = "nudge-window up"
+"mod+shift+right" = "nudge-window right"
+"mod+shift+1" = "move-to-bookmark 1"
+"mod+shift+2" = "move-to-bookmark 2"
+"mod+shift+3" = "move-to-bookmark 3"
+"mod+shift+4" = "move-to-bookmark 4"
 
 # misc
 "mod+shift+s" = "spawn grim -g \"$(slurp -d)\" - | wl-copy"
 "alt+Print"   = "spawn driftwm msg screenshot window -o - | wl-copy"
 "mod+shift+r" = "reload-config"
+"mod+ctrl+shift+q" = "quit"
 
 # wallpaper
 [background]
@@ -82,3 +90,13 @@ type = "none"
 
 [session]
 restore_windows = "relaunch"
+restore_bookmarks = false
+
+[navigation.bookmarks]
+"1" = [-1750, 555]
+"2" = [1750, 555]
+"3" = [-1750, -1750]
+"4" = [1750, -1750]
+
+[decorations]
+default_mode = "minimal"
