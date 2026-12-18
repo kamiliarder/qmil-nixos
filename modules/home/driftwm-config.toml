@@ -43,7 +43,7 @@ autostart = [
 "mod+shift+p"    = "toggle-pin-to-screen"
 # resizing
 "mod+ctrl+right" = "resize-to-snap right"
-"mod+ctrl+left"  = "resize-to-snap right"
+"mod+ctrl+left"  = "resize-to-snap left"
 "mod+ctrl+up" = "resize-to-snap up"
 "mod+ctrl+down" = "resize-to-snap down"
 "mod+ctrl+h" = "grow-window left"
@@ -78,7 +78,7 @@ autostart = [
 "mod+shift+4" = "move-to-bookmark 4"
 
 # misc
-"mod+shift+s" = "spawn grim -g \"$(slurp -d)\" - | wl-copy"
+"mod+shift+s" = "spawn noctalia msg screenshot-region"
 "alt+Print"   = "spawn driftwm msg screenshot window -o - | wl-copy"
 "mod+shift+r" = "reload-config"
 "mod+ctrl+shift+q" = "quit"
