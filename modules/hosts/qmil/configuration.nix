@@ -187,6 +187,8 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
     adw-gtk3
     grim
     slurp
+    yazi
+    inputs.quadra.packages.${pkgs.stdenv.hostPlatform.system}.quadra
     ];
 
   system.stateVersion = "26.05";

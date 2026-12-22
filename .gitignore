@@ -1,2 +1,4 @@
 /.direnv/flake-inputs
 /modules/features/ordis.nix
+AGENTS.md
+nixos-managing

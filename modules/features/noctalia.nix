@@ -1,5 +1,5 @@
 { self, inputs, ... }: {
-  flake.nixosModules.noctalia = {
+  flake.nixosModules.noctalia = { pkgs, ...}: {
     imports = [
       inputs.noctalia.nixosModules.default
     ];
@@ -9,6 +9,13 @@
 
       recommendedServices.enable = true;
     };
+
+    services.udisks2.enable = true;
+
+    environment.systemPackages = [
+      pkgs.wl-mirror
+      pkgs.udiskie
+    ];
   };
 }
 

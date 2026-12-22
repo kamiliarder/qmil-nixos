@@ -36,6 +36,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    quadra = {
+      url = "github:QuadraHQ/quadra";
+    };
+
   };
 
   nixConfig = {
