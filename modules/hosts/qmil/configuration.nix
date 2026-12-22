@@ -12,6 +12,7 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
     self.nixosModules.driftwm
     inputs.home-manager.nixosModules.home-manager
     inputs.agenix.nixosModules.default
+    inputs.self.nixosModules.steam
   ];
 
   # Bootloader
@@ -168,6 +169,12 @@ flake.nixosModules.qmilConfiguration = { config, pkgs, lib, ... }:
     '';
   };
 
+  qmil.steam = {
+    enable = true;
+    gamescopeSession.enable = false;
+    protontricks.enable = true;
+    remoteplay.openFirewall = false;
+  };
 
   environment.systemPackages = with pkgs; [
     git
