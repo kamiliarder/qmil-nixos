@@ -86,6 +86,7 @@
 
             enabledExtensions = with spicePkgs.extensions; [
               adblock
+              keyboardShortcut
             ];
 
             theme = spicePkgs.themes.dreary;
